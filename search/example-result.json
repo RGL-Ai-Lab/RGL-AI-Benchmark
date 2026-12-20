@@ -1,0 +1,21 @@
+{
+  "scope": "synthetic four-file fixture",
+  "tool": "ripgrep 15.1.0",
+  "checks": {
+    "literal_search": true,
+    "hidden_exclusion": true,
+    "explicit_hidden": true,
+    "no_match": true,
+    "sources_unchanged": true
+  },
+  "samples": 5,
+  "mean_ms": 4.389468609588221,
+  "median_ms": 4.284492024453357,
+  "times_ms": [
+    3.505608008708805,
+    4.681863007135689,
+    3.8732670072931796,
+    4.284492024453357,
+    5.602113000350073
+  ]
+}
