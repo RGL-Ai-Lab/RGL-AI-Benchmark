@@ -25,3 +25,7 @@ Offline scoring only, not a model runner. The caller supplies results and trustw
     python3 -B -m unittest -v
 
 [RGL Open Source](https://github.com/RGL-Ai-Lab) · [YouTube](https://www.youtube.com/channel/UCF1jxJh6JCfRQazdSQlh79g) · [Patronite](https://patronite.pl/retrogaminglab)
+
+## Search Benchmark Toolkit
+
+[Offline synthetic search benchmark](search/README.md) using ripgrep; independent of the model evaluator.
