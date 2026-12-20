@@ -1,0 +1,11 @@
+{
+  "model": "demo",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "message": {
+        "content": "{\"count\":3}"
+      }
+    }
+  ]
+}
