@@ -1,0 +1,2 @@
+# Search Benchmark Toolkit
+Offline synthetic ripgrep benchmark. Requires Python 3 and ripgrep. Run `python3 search/search_benchmark.py --samples 5` from repository root. Tests literal matching, hidden-file handling, no-match exit status and fixture integrity. No private files or arbitrary shell commands. Timings include process startup and are not whole-disk throughput or comparative speedup claims. Original RGL qualification also used fd 10.3.0 and hyperfine 1.19.0; those tools are not bundled or required by this portable extract.
