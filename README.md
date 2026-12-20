@@ -29,3 +29,7 @@ Offline scoring only, not a model runner. The caller supplies results and trustw
 ## Search Benchmark Toolkit
 
 [Offline synthetic search benchmark](search/README.md) using ripgrep; independent of the model evaluator.
+
+## Model Quality Toolkit
+
+[Offline model response preflight / Walidacja odpowiedzi modeli](quality/README.md). Structural validation only; independent semantic review required.
