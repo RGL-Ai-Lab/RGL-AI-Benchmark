@@ -25,3 +25,7 @@ Ewaluacja offline, bez uruchamiania modeli. Tożsamość modelu i czas dostarcza
     python3 -B -m unittest -v
 
 [RGL Open Source](https://github.com/RGL-Ai-Lab) · [YouTube](https://www.youtube.com/channel/UCF1jxJh6JCfRQazdSQlh79g) · [Patronite](https://patronite.pl/retrogaminglab)
+
+## Model Quality Toolkit
+
+[Offline model response preflight / Walidacja odpowiedzi modeli](quality/README.md). Structural validation only; independent semantic review required.
